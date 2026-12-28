@@ -760,8 +760,7 @@ a, .btn, button, summary { text-decoration: none !important; }
   .mobile-nav .btn { min-height: 52px; width: 100%; align-self: stretch; margin-top: 4px; }
 
   .hero { padding-top: 32px; padding-bottom: 84px; }
-  .hero h1 { line-height: 1.06; margin-top: 4px; }
-  h2, .intro-copy h2, .signature h2, .lunch .showcase-copy h2, .feast h2, .main-menu h2, .atmosphere h2, .neighborhood h2, .visit-copy h2, .faq-heading h2, .closing h2 { line-height: 1.06; }
+  .hero h1 { margin-top: 4px; }
   .hero-sub { white-space: normal; margin-top: 6px; }
   .hero-actions { width: 100%; gap: 12px; margin-top: 18px; align-items: center; }
   .hero .btn-cream, .hero .text-link, .hero-actions .btn, .hero-actions .text-link { width: min(260px, 100%); min-height: 50px; }
