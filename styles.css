@@ -743,3 +743,128 @@ a, .btn, button, summary { text-decoration: none !important; }
 .closing .btn-cream:hover { background-image: var(--grad-forest-hover); }
 .neighborhood .ln-actions .btn-outline-light { background-color: #b3261e; background-image: linear-gradient(135deg, #8c1913 0%, #6e120e 100%); }
 .lunch .btn-forest, .lunch .showcase-actions .btn { background-color: #0a3b14; background-image: var(--grad-forest); color: #ffffff !important; }
+
+/* ===== v8 mobile look and feel ===== */
+.hero-foot { justify-content: flex-end; }
+
+@media (max-width: 860px) {
+  :root { --header-h: 68px; }
+  .site-header { gap: 12px; padding-left: 20px; padding-right: 20px; }
+  .brand { min-height: 44px; align-items: center; }
+  .brand img { height: 44px; }
+  .header-cta { min-height: 44px; padding: 10px 14px; font-size: 0.86rem; margin-left: auto; }
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; min-width: 46px; min-height: 46px; }
+
+  .mobile-nav { padding: 16px 20px 24px; gap: 10px; }
+  .mobile-nav a:not(.btn), .mobile-nav a { min-height: 52px; padding: 12px 18px; font-size: 1.05rem; }
+  .mobile-nav .btn { min-height: 52px; width: 100%; align-self: stretch; margin-top: 4px; }
+
+  .hero { padding-top: 32px; padding-bottom: 84px; }
+  .hero h1 { line-height: 1.06; margin-top: 4px; }
+  h2, .intro-copy h2, .signature h2, .lunch .showcase-copy h2, .feast h2, .main-menu h2, .atmosphere h2, .neighborhood h2, .visit-copy h2, .faq-heading h2, .closing h2 { line-height: 1.06; }
+  .hero-sub { white-space: normal; margin-top: 6px; }
+  .hero-actions { width: 100%; gap: 12px; margin-top: 18px; align-items: center; }
+  .hero .btn-cream, .hero .text-link, .hero-actions .btn, .hero-actions .text-link { width: min(260px, 100%); min-height: 50px; }
+  .hero-media::after {
+    background: linear-gradient(180deg, #0a3b14 0%, #0a3b14 30%, rgba(10, 59, 20, 0.72) 42%, rgba(10, 59, 20, 0.18) 54%, rgba(10, 59, 20, 0) 66%, rgba(10, 59, 20, 0.28) 100%);
+  }
+  .hero-foot { bottom: 18px; left: 20px; right: 20px; align-items: center; }
+  .hero-location { min-height: 44px; padding: 10px 14px; font-size: 0.72rem; letter-spacing: 0.08em; }
+
+  .section-pad { padding-left: 20px; padding-right: 20px; }
+  .intro-copy, .signature, .main-menu, .atmosphere-copy, .neighborhood-inner, .faq { }
+  .category-strip { margin-left: -20px; margin-right: -20px; padding: 16px 20px; gap: 10px; }
+  .category-strip a { min-height: 52px; }
+
+  .signature-grid { gap: 36px; }
+  .signature-card .btn { width: 100%; justify-content: center; min-height: 48px; }
+  .signature .btn-outline-light { min-height: 48px; }
+
+  .lunch .showcase-media .photo-slot, .photo-slot-feast.photo-filled { min-height: 0; height: auto; aspect-ratio: 4 / 3; }
+  .lunch .showcase-copy, .feast-copy { padding: 44px 20px 52px; }
+  .acc-btn { min-height: 52px; padding: 12px 14px; }
+
+  .tablist { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tab { min-height: 48px; width: 100%; padding: 10px 12px; white-space: nowrap; }
+  .tab:last-child { grid-column: 1 / -1; }
+
+  .ln-actions, .closing-actions, .visit-actions, .showcase-actions { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+  .ln-actions .btn, .closing-actions .btn, .visit-actions .btn, .showcase-actions .btn, .atmosphere .btn, .sharing-bottom .btn { width: 100%; min-height: 50px; }
+
+  .faq-list summary { min-height: 52px; }
+
+  .closing-footer { margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; }
+  .footer-brand { width: min(280px, 72%); }
+  .footer-grid { gap: 22px; }
+  .footer-baseline { gap: 18px; align-items: stretch; }
+  .footer-baseline .btn { width: 100%; min-height: 48px; }
+}
+@media (max-width: 374px) {
+  .header-cta { padding: 10px 10px; font-size: 0.8rem; }
+}
+
+@media (max-width: 860px) {
+  .closing-actions .btn, .closing .closing-actions .btn { width: min(280px, 100%); align-self: center; }
+  .address-caption { white-space: normal; }
+}
+
+/* ===== v8 add-ons: red hero line, hero CTA group with Online Ordering ===== */
+.hero h1 .hero-line-red { color: #f03e36; text-shadow: 0 1px 2px rgba(1, 20, 6, 0.55), 0 2px 14px rgba(1, 20, 6, 0.45); }
+.hero-actions { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+.hero .btn-forest,
+.hero .btn-forest:hover { background-color: #0a3b14; }
+.hero .btn-forest { background-image: var(--grad-forest); color: #ffffff !important; }
+.hero .btn-forest:hover { background-image: var(--grad-forest-hover); }
+.hero .text-link,
+.hero .btn-forest { min-width: 190px; }
+
+@media (max-width: 860px) {
+  .hero-actions { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%; }
+  .hero-actions .btn-cream { flex: 0 0 100%; width: min(260px, 100%); min-height: 50px; }
+  .hero-actions .text-link,
+  .hero-actions .btn-forest { flex: 1 1 0; width: auto; min-width: 0; max-width: calc((100% - 12px) / 2); min-height: 50px; padding-left: 10px; padding-right: 10px; white-space: nowrap; }
+}
+@media (max-width: 374px) {
+  .hero-actions .text-link,
+  .hero-actions .btn-forest { font-size: 0.9rem; padding-left: 8px; padding-right: 8px; }
+}
+
+/* ===== v8 add-on: longer hero subheadline ===== */
+.hero-sub {
+  max-width: 46ch;
+  line-height: 1.45;
+  color: #ffffff;
+  text-wrap: balance;
+  white-space: normal;
+}
+@media (max-width: 860px) {
+  .hero-sub {
+    max-width: 34ch;
+    line-height: 1.45;
+    font-size: 1rem;
+    margin-top: 8px;
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+}
+
+/* Match Plan your visit height and type to the other hero buttons */
+.hero .text-link,
+.hero .btn-forest,
+.hero .btn-cream {
+  min-height: 48px;
+  height: 48px;
+  font-size: 0.98rem;
+  line-height: 1.2;
+  box-sizing: border-box;
+}
+@media (max-width: 860px) {
+  .hero .text-link,
+  .hero .btn-forest,
+  .hero .btn-cream,
+  .hero-actions .btn,
+  .hero-actions .text-link {
+    min-height: 50px;
+    height: 50px;
+  }
+}
